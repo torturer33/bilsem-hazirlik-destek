@@ -12,7 +12,7 @@ Sınıf seçimi, soru ilerlemesi, çalışma sonuçları ve uygulama ayarları c
 
 ## Abonelik bilgileri
 
-Yıllık aboneliğin ödemesini Apple işler. RevenueCat, aboneliği doğrulamak ve geri yüklemek için rastgele oluşturulan bir uygulama kimliği ile mağaza işlem ve abonelik bilgilerini işler. Abonelik doğrulaması sırasında SDK, uygulama ve cihaz sürümü ile mağaza bölgesi gibi teknik bilgileri de işleyebilir. Kart bilgileri uygulama üzerinden toplanmaz. Uygulamada reklam amaçlı takip bulunmaz. [RevenueCat gizlilik açıklaması](https://www.revenuecat.com/privacy) · [Apple gizlilik açıklaması](https://www.apple.com/legal/privacy/tr/)
+Yıllık aboneliğin ödemesini Apple işler. RevenueCat, aboneliği doğrulamak, geri yüklemek ve satın alma raporları oluşturmak için rastgele oluşturulan bir uygulama kimliği ile mağaza işlem ve abonelik bilgilerini işler. Abonelik doğrulaması sırasında SDK, uygulama ve cihaz sürümü ile mağaza bölgesi gibi teknik bilgileri de işleyebilir. Kart bilgileri uygulama üzerinden toplanmaz. Uygulamada reklam amaçlı takip bulunmaz. [RevenueCat gizlilik açıklaması](https://www.revenuecat.com/privacy) · [Apple gizlilik açıklaması](https://www.apple.com/legal/privacy/tr/)
 
 ## Verileri sıfırlama ve destek
 
